@@ -1,0 +1,4 @@
+import json
+with open("machine_data.json", "r", encoding="utf-8") as f:
+    data = json.load(f)
+print(data["machines"])

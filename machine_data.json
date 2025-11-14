@@ -1,0 +1,62 @@
+{
+    "machines": {
+        "Smelter": {
+            "name": "Smelter",
+            "category": "Üreticiler",
+            "image": "icons/Smelter.png",
+            "recipes": [
+                {
+                    "name": "Iron Ingot",
+                    "inputs": [
+                        "Iron Ore"
+                    ],
+                    "outputs": [
+                        "Iron Ingot"
+                    ]
+                },
+                {
+                    "name": "Copper Ingot",
+                    "inputs": [
+                        "Copper Ore"
+                    ],
+                    "outputs": [
+                        "Copper Ingot"
+                    ]
+                }
+            ],
+            "description": "Madenleri eriterek külçe üretir."
+        },
+        "Packager": {
+            "name": "Packager",
+            "category": "Üreticiler",
+            "description": "Standart Paketleyici",
+            "recipes": [
+                {
+                    "name": "Packaged Fuel",
+                    "inputs": [
+                        "Empty Canister",
+                        "Fuel"
+                    ],
+                    "outputs": [
+                        "Packaged Fuel"
+                    ]
+                }
+            ],
+            "image": "C:/Users/gapcu/Documents/vscode/SatisUİ/icons/Packager.png"
+        },
+        "Storage Container": {
+            "name": "Storage Container",
+            "category": "Depolama",
+            "description": "basit bir konteyner",
+            "recipes": [],
+            "image": "C:/Users/gapcu/Documents/vscode/SatisUİ/icons/Storage_Container.png"
+        },
+        "asdasd": {
+            "name": "asdasd",
+            "category": "Üreticiler",
+            "description": "asdasd",
+            "image": "C:/Users/gapcu/Documents/vscode/SatisUİ/icons/Aluminum_Scrap.png",
+            "recipes": []
+        }
+    }
+}
